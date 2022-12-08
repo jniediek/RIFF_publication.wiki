@@ -17,7 +17,7 @@ Every experiment in the RIFF is controlled by a Matlab program specific to the e
 For this tutorial, open the file [acquisition/L_D_task_GUI/maestro.mlapp](acquisition/L_D_task_GUI/maestro.mlapp). 
 
 In Design View, you see the design of the user interface. In Code View, you have access to the Matlab code that operates the user interface. 
-![Design View of the localization/discrimination mlapp](cropped_screenshot_LD_design_view.png | width=50%)
+<img src=cropped_screenshot_LD_design_view.png alt="Design View of the localization/discrimination mlapp" width=70%>
 
 ### 1. Change the rule for selecting a new target location
 The current localization/discrimination task program randomly selects a new target for each new trial. You would like to change this rule such that in 75% of all trials, IA1 will be the target location, and in the remaining 25% of trials, a different, random IA will be the target.
