@@ -1,5 +1,4 @@
-# How to run your own experiment in the RIFF
-## Your mission
+# Your mission
 Imagine you are new in the lab and your plan is to study behavioral biases in rats. You would like to implement a suitable task in the RIFF, and you have three ideas (we try to keep things simple).
 
 1. You fix one target location, say Interaction Area 1 (IA1). Your planned task requires the rat to go to IA1 in 75% of all trials and to a different, random IA in 25% of all trials. Will rats develop a bias towards going to IA1 even in trials where the target is not IA1?
@@ -9,16 +8,16 @@ Imagine you are new in the lab and your plan is to study behavioral biases in ra
 3. You would like to decouple targets from reward delivery. Let's say all rewards will be delivered at IA5 regardless of the target location. Will rats  develop a bias towards running to IA5 instead of the correct target?
 
 
-## How to implement the task
-This tutorial shows you how to implement a task in the RIFF that has all of the features 1.--3. Instead of writing the program from scratch, we modify the existing localization/discrimination experiment. 
+# How to implement the task
+This tutorial shows you how to implement a task in the RIFF that has all of the features 1. to 3. Instead of writing the program from scratch, we modify the existing localization/discrimination experiment. 
 
-### Code structure
+## Code structure
 Every experiment in the RIFF is controlled by a Matlab program specific to the experiment. A GUI is used to start an experiment session, and to modify session parameters. 
 
-For this tutorial, open the file [acquisition/L_D_task_GUI/maestro.mlapp](acquisition/L_D_task_GUI/maestro.mlapp]). 
+For this tutorial, open the file [acquisition/L_D_task_GUI/maestro.mlapp](acquisition/L_D_task_GUI/maestro.mlapp). 
 
 In Design View, you see the design of the user interface. In Code View, you have access to the Matlab code that operates the user interface. 
-![Design View of the localization/discrimination mlapp](cropped_screenshot_LD_design_view.png)
+![Design View of the localization/discrimination mlapp](cropped_screenshot_LD_design_view.png | width=50%)
 
 ### 1. Change the rule for selecting a new target location
 The current localization/discrimination task program randomly selects a new target for each new trial. You would like to change this rule such that in 75% of all trials, IA1 will be the target location, and in the remaining 25% of trials, a different, random IA will be the target.
