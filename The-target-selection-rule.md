@@ -18,6 +18,14 @@ if s.type == 'center'
     else
         s.area = randi(nAreas);
     end
+    rewardInd = find(app.stimdir.type == 'reward' & app.stimdir.area == s.area);
+    rewardInd = app.stimdir.stimlistLine(rewardInd);
+    behavDIO.action=0;
+    soundinfo.toplay=1; % play target sound
+    soundinfo.line=rewardInd;
+    disp(['target sound for area ',num2str(s.area)]);
+    s.behavior = categorical({'no'});
+    s.type=categorical({'NPWait'});
 
 elseif s.type == 'repeat'
     (...)
@@ -48,19 +56,12 @@ else
 end
 ```
 
-This means that in 75% of cases (whenever `rand()` returns a number smaller than 0.75), we set the next area to 1, and to a random area in the range 2...6 in the remaining 25% of cases.
+This means that in 75% of cases (whenever `rand()` returns a number smaller than 0.75), we set the next area to 1, and to a random area in the range 2...6 in the remaining 25% of cases. That is exactly what we wanted to implement!
 
 The next few lines of code select the correct target sound to be played and set the next state 
 to `NPWait` ("nose-poke wait", because now the system waits for a nose-poke of the rat). 
 
-to see how the system handles correct and incorrect pokes. For example, not that we have 
-```
-if r.area == s.area
-behavDIO.action = 1;
-behavDIO.port = r.action;
-```
-This means that if the rat poked in the current target location, the behavioral system has to deliver a reward the same port (behavDIO.port = r.action).
-
+---
 
 ## Next
 [How to modify sound stimuli](How-to-modify-sound-stimuli)
