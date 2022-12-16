@@ -40,7 +40,7 @@ elseif s.type == 'wait'
 end
 ```
 
-As you can see, `s.type` can be `center`, `repeat`, `NPWait`, or `wait`. In the `center` state, a new target location is selected (we implemented a special version of the task, set by `app.chooseonlyfarareasCheckBox.Value`, but you can ignore this!). The next target location is chosen simply as
+As you can see, `s.type` can be `center`, `repeat`, `NPWait`, or `wait`. In the `center` state, a new target location is selected (we have also implemented a special version of the task, set by `app.chooseonlyfarareasCheckBox.Value`, **but you can ignore this**). The next target location is chosen simply as
 
 ```
 s.area = randi(nAreas);
