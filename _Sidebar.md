@@ -1,5 +1,6 @@
 [RIFF Wiki Home](Home)
 
 # Tutorial
-[1. Your Mission](Your-mission.md)
-[2. Code structure](Code-structure.md)
+
+1. [Your Mission](Your-mission)
+2. [Code structure](Code-structure)
