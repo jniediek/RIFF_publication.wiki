@@ -1,8 +1,8 @@
-The current localization/discrimination task program randomly selects a new target for each new trial. You would like to change this rule such that in 75% of all trials, IA1 will be the target location, and in the remaining 25% of trials, a different, random IA will be the target.
+The current localization/discrimination task program randomly selects a new target for each new trial. You would like to change this rule such that in 75% of all trials, Interaction Area 1 (IA1) will be the target location, and in the remaining 25% of trials, a different, random IA will be the target.
 
-The target selection rule is implemented in the function ``nextStateAction``. This function is called in the main control loop of the program (``while app.Stop == 0`` etc).
+The target selection rule is implemented in the function `nextStateAction`. This function is called in the main control loop of the program (`while app.Stop == 0` etc).
 
-### Modify the function ``nextStateAction``
+### Modify the function `nextStateAction`
 
 Conceptually, we think about experiments in the RIFF as Markov Decision Processes (MDPs). The RIFF is always in one of (potentially many) well-defined states, and the rat can take well-defined actions. For every current state and current action, we have to define the next state. The state transitions can be probabilistic.
 
