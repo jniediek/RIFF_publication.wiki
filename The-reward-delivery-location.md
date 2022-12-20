@@ -41,3 +41,9 @@ chanid = 'Port5/Line0:0';
 ```
 
 That's it! from now on, all rewards will be food at IA5. Have you become curious how the rat is going to behave in this situation?
+
+---
+
+## Other code modifications
+- [How to change the target selection rule](The-target-selection-rule)
+- [How to modify sound stimuli](How-to-modify-sound-stimuli)
