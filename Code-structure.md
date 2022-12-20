@@ -1,4 +1,3 @@
-# Intro
 Each experiment in the RIFF is controlled by a Matlab program specific to the experiment. A GUI is used to start an experiment session, and to modify session parameters. 
 
 First download/clone this Repository ([Zipfile download link](https://github.com/jniediek/RIFF_publication/archive/refs/heads/main.zip)).
