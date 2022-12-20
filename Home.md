@@ -1,1 +1,10 @@
 ## How to implement your own experiment in the RIFF
+
+This is a tutorial that shows how to modify the code that comes with the RIFF in order to create your own experiment. We are going to create, step by step, an experiment that is suitable to study behavioral biases in rats!
+
+1. [Your Mission](Your-mission)
+2. [General code structure](Code-structure)
+3. Creating a new modified task
+   - [The target selection rule](The-target-selection-rule)
+   - [The sound stimuli](How-to-modify-sound-stimuli)
+   - [The reward delivery location](The-reward-delivery-location)
