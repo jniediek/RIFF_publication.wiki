@@ -17,21 +17,19 @@ In Code View, you see the code.
 ## `INITButtonPushed`
 The following systems are initialized here
 
-- The RX8
-- The PA5
-- The SNR
-  Make sure to enter the MAC addresses according to your own hardware
+- The RX8 [description of hardwawre](https://www.tdt.com/docs/hardware/rx8-multi-i-o-processor/)
+- The PA5 [description of hardware](https://www.tdt.com/docs/hardware/pa5-programmable-attenuator/)
+- The SNR 
 
+This function is also the place where you enter the MAC addresses of your SNR hardware.
+
+## `ConnectButtonPushed`
+The connection to the rat tracker module is initialized here. 
+
+This is the place where you enter the IP address of the computer that runs the rat tracker.
 
 ## `LOADButtonPushed`
-```
-load(file_name);
-app.stimlist = S;
+Here, you can choose the stimulus table to load for the current experiment.  [Here](How-to-modify-sound-stimuli) is a description of the stimulus table format that we use. 
 
-app = prepareSounds(app);
-```
-
-```
-app.stimlist.T
-
-```
+## `GOButtonPushed`
+This starts an experiment session.
