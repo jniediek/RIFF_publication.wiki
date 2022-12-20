@@ -17,8 +17,8 @@ In Code View, you see the code.
 ## `INITButtonPushed`
 The following systems are initialized here
 
-- The RX8 [description of hardwawre](https://www.tdt.com/docs/hardware/rx8-multi-i-o-processor/)
-- The PA5 [description of hardware](https://www.tdt.com/docs/hardware/pa5-programmable-attenuator/)
+- The RX8 ([description of hardware](https://www.tdt.com/docs/hardware/rx8-multi-i-o-processor/))
+- The PA5 ([description of hardware](https://www.tdt.com/docs/hardware/pa5-programmable-attenuator/))
 - The SNR 
 
 This function is also the place where you enter the MAC addresses of your SNR hardware.
