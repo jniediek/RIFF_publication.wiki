@@ -42,13 +42,13 @@ end
 
 As you can see, `s.type` can be `center`, `repeat`, `NPWait`, or `wait`. In the `center` state, a new target location is selected (we have also implemented a special version of the task, set by `app.chooseonlyfarareasCheckBox.Value`, **but you can ignore this**). The next target location is chosen simply as
 
-```
+```matlab
 s.area = randi(nAreas);
 ```
 
 We change this part to the following
 
-```
+```matlab
 if rand() < 0.75 
 	s.area = 1;
 else
