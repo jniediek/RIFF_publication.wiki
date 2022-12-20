@@ -63,5 +63,6 @@ to `NPWait` ("nose-poke wait", because now the system waits for a nose-poke of t
 
 ---
 
-## Next
-[How to modify sound stimuli](How-to-modify-sound-stimuli)
+## Other code modifications
+- [How to change the reward delivery location](The-reward-delivery-location)
+- [How to modify sound stimuli](How-to-modify-sound-stimuli)
