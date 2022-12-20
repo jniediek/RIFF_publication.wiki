@@ -9,7 +9,7 @@ Currently, each sound is played from the speakers above the **target** interacti
 ![Sound stimuli](cropped_screenshot_sound_stimuli_modified.png)
 
 
-Then save the modified 'S' by running
+Then save the modified `S` by running
 
 ```matlab
 save('allSounds_20dB_BiasStudy.mat', 'S')
