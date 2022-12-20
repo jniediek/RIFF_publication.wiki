@@ -15,7 +15,7 @@ Then save the modified `S` by running
 save('allSounds_20dB_BiasStudy.mat', 'S')
 ```
 
-From now on, you can simply load you modified stimulus table from the task GUI.
+From now on, you can simply load your modified stimulus table from the task GUI.
 
 Are the rats going to learn this modified task?
 
