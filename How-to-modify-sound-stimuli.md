@@ -18,3 +18,10 @@ save('allSounds_20dB_BiasStudy.mat', 'S')
 From now on, you can simply load you modified stimulus table from the task GUI.
 
 Are the rats going to learn this modified task?
+
+
+---
+
+## Other code modifications
+- [How to change the target selection rule](The-target-selection-rule)
+- [How to change the reward delivery location](The-reward-delivery-location)
