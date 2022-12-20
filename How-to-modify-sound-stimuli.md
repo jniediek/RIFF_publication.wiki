@@ -1,0 +1,6 @@
+Sounds are controlled via stimulus tables. These are Matlab files that are prepared once during the design of each experiment. They stay the same across sessions unless you would like to change something. For the localization/discrimination task, a stimulus table is contained in the folder [`stim_tables`](../tree/main/acquisition/L_D_task_GUI_minimal/stim_tables).
+
+Open the file `allSounds_20dB.mat` in Matlab. It contains a struct `S` with two fields, `S.T` and `S.paramFile`. The table `S.paramFile` contains the paths to the stimulus sound files, so if you like to change the sounds, you need to change their paths here. Many specifics related to the sounds are controlled in the table `S.T`. It looks like this
+
+Currently, each sound is played from the speakers above the **target** interaction area (IA). The speakers are numbered 1..12 and two of them are placed in each of the six IAs. Instead of playing a sound directly above the target, we would like to play it from the speakers left and right of the target. So for example for IA3, currently speakers 5 and 6 are used, and we would like to change that to speakers 4 and 7. After making all changes, `S.T` will look like this
+
