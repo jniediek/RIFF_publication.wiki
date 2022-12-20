@@ -1,4 +1,4 @@
-The food/water rewards in the RIFF are processed in the function [`behavOUT`](. This function uses named ports, and the Matlab function `outputSingleScan` (from the Data Acquisition Toolbox). Each call to this function causes a single reward release at the selected port.
+The food/water rewards in the RIFF are processed in the function `behavOUT`. This function uses named ports, and the Matlab function `outputSingleScan` (from the Data Acquisition Toolbox). Each call to this function causes a single reward release at the selected port.
 
 ```matlab
 function bline = behavOUT(app, behavDIO, lines)
