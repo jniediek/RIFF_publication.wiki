@@ -10,7 +10,7 @@
    - [The reward delivery location](The-reward-delivery-location)
 
 
-# How to analyze results from the RIFF
+# How to analyze recorded data from the RIFF
 
 1. [Raw data files](File-types)
 2. [The analysis pipeline](analysis-pipeline)
