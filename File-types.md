@@ -1,6 +1,6 @@
 # Raw data 
 
-##### This table provides an overview of the various data files that are generated during each experiment in the RIFF
+This table provides an overview of the various data files that are generated during each experiment in the RIFF:
 
 Data type   | Computer   | Data origin |    File extension 
 ---|---|---|---      
@@ -13,14 +13,14 @@ Neural data | (Headstage) | Deuteron RatLog-32| `.DT2`
 Neural metadata  | (Headstage) | Deuteron RatLog-32|  `.NLE` 
 Transceiver logging data  | Timing | Deuteron Radio Transceiver Software | `.txt` 
 
-##### The following raw data files are continuously saved on local drives on the respective computers during the ongoing experiment
+The following raw data files are continuously saved on local drives on the respective computers during the ongoing experiment
 
 - Main control program log file
 - Video frames
 - Behavioral event log file
 - Time synchronization information (TTLs)
 
-##### The following raw data files are saved on the internal SD memory card of the Deuteron RatLog-32
+The following raw data files are saved on the internal SD memory card of the Deuteron RatLog-32
 
 - Neural recording data files
 - Neural recording log file
@@ -48,7 +48,7 @@ For analysis, data files are organized into folders corresponding to the file or
 
 Inside each of these folders, data are organized by the calendar date of the experiment. The `.NLE` files originating from the Deuteron logger are  converted into `.csv` format on the file server for analysis, using the "Event File Reader 7.2" DLL supplied by Deuteron.
 
-For example, our [example session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) contains the following file tree:
+For example, our [sample recording session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) contains the following file tree:
 
 ```
 ├── behavior
