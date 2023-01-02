@@ -1,6 +1,6 @@
 [RIFF Wiki Home](Home)
 
-# How to program an experiment in the RIFF
+# How to program your own experiment in the RIFF
 
 1. [Your Mission](Your-mission)
 2. [General code structure](Code-structure)
