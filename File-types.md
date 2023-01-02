@@ -17,17 +17,19 @@ Transceiver logging data  | Neural | Deuteron Radio Transceiver Software | `.txt
 
 ## Raw data organization
 
-##### These raw data types are continuously saved on local drives on the respective computers during the ongoing experiment
+##### The following raw data files are continuously saved on local drives on the respective computers during the ongoing experiment:
 
-- Main control program
+- Main control program log
 - Video frames
-- Behavioral event log
+- Behavioral event log 
 - Time synchronization information (TTLs)
 
-The 
-, except for the neural recordings
+##### The following raw data files are saved on the internal SD memory card of the Deuteron RatLog-32
 
-data recorded by the deuteron logger is first stored on the logger's internal SD memory card, and then copied from the SD card to the Neural computer immediately after each experiment, using a standard USB reader for SD cards.
+- Neural recording data
+
+After 
+
 
 The folders holding the recorded data are shared on the local network via a standard Windows (Server Message Block) share. A Linux computer outside the RIFF room mounts the four (Main, Camera, Behavior, Neural) shared folders and copies the data from all shares to a file server every 24 hours (implemented via rsync and the cron job scheduler). This file server uses RAID technology for redundancy and performance. Md5 checksums of all copied files are calculated and stored in a plain text database, to allow for future file integrity checks. These md5 checksums are also used periodically to safely delete files from the four experiment computers.
 
