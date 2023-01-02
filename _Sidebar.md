@@ -1,6 +1,6 @@
 [RIFF Wiki Home](Home)
 
-# Tutorial
+# How to program an experiment in the RIFF
 
 1. [Your Mission](Your-mission)
 2. [General code structure](Code-structure)
@@ -8,3 +8,10 @@
    - [The target selection rule](The-target-selection-rule)
    - [The sound stimuli](How-to-modify-sound-stimuli)
    - [The reward delivery location](The-reward-delivery-location)
+
+
+# How to analyze results from the RIFF
+
+1. [Raw data files](File-types)
+2. [The analysis pipeline](analysis-pipeline)
+3. [Processed data files](processed-data-files)
