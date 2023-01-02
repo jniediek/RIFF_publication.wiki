@@ -1,6 +1,6 @@
 The current localization/discrimination task program randomly selects a new target for each new trial. You would like to change this rule such that in 75% of all trials, Interaction Area 1 (IA1) will be the target location, and in the remaining 25% of trials, a different, random IA will be the target.
 
-The target selection rule is implemented in the function [`nextStateAction`](https://github.com/jniediek/RIFF_publication/acquisition/L_D_task_GUI/nextStateAction.m) . This function is called from the main control loop of `maestro.mlapp`.
+The target selection rule is implemented in the function [`nextStateAction`](https://github.com/jniediek/RIFF_publication/tree/main/acquisition/L_D_task_GUI/nextStateAction.m) . This function is called from the main control loop of `maestro.mlapp`.
 
 ### Modify the function `nextStateAction`
 
