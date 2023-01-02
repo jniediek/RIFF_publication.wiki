@@ -4,8 +4,8 @@
 
 ##### This table provides an overview of the various data files that are generated during each experiment in the RIFF
 
- Data type | Computer | Data origin |  File extension 
----| ---     | ---      | ---      | ----
+Data type   | Computer   | Data origin |    File extension 
+---|---|---|---      
 Main control output | Main | Matlab, main control loop (`maestro`) | `.mat` 
 Video frames | Camera  | Matlab/camera control script (`RatTracker`)| `.tif` 
 Video metadata | Camera | Matlab/camera control script (`RatTracker`) |`.txt` 
