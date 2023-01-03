@@ -1,9 +1,15 @@
 Here we show how to use the data analysis pipeline to process raw data files from the RIFF. We use our [sample session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) to illustrate the processing steps.
 
+So to follow these instructions, please download the file [`RIFF_data_set1.zip`](https://figshare.com/ndownloader/files/29001174) and unzip it. This will create a folder `RIFF_data`.
 
+Next, download our [data processing pipeline](https://github.com/jniediek/RIFF_publication/tree/main/processing) (by cloning/downloading this repository).
+
+In Matlab, the `processing` folder will look like this:
+
+![Matlab with pipeline](cropped_screenshot_matlab_open.png)
 
 ### Experiment table
-To automatize data processing as much as possible, the experimenter fills a table containing a line for each conducted experiment. This table has the following columns
+We store information about all experiments in a table with a fixed format. The columns of this table are as follows: 
 
 - year, month, day, project name, animal number, type of experiment (e.g., "Passive Listening" or "Behavior")
 - one identifying number for the camera files, behavior files, and main `.mat` files for this experiment, respectively
@@ -13,9 +19,14 @@ To automatize data processing as much as possible, the experimenter fills a tabl
 - an indication whether the experiment should be analyzed (true/false)
 - other comments
 
-Here, *project name* is an overarching name, under which many animals and many sessions are organized, while *type of experiment* is a name for different experiments typically conducted back-to-back in the same animal on one day.
+#### Note
+In this table, *project name* is a name under which many animals and many sessions are organized, while *type of experiment* is a name for different experiments typically conducted back-to-back in the same animal on one day.
 
-Each line of this table thus allows to automatically identify all data files pertaining to exactly one experiment. One such table is stored per month. The tables are uploaded in `.csv` format to a repository on [github.com](github.com) to preserve them and track possible changes or corrections.
+
+
+Each line of this table thus allows to automatically identify all data files pertaining to exactly one experiment. One such table is stored per month. The tables are saved in `.csv` format.
+
+
 
 ### General structure 
 All data processing scripts for the RIFF are written in Matlab (tested with version 2018b). The general structure of processing is as follows:
