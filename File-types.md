@@ -70,4 +70,4 @@ For example, our [sample recording session](https://figshare.com/articles/datase
 ```
 
 ***
-The [next step](TBD) is to run our data analysis pipeline on the raw data files.
+The [next step](The-analysis-pipeline) is to run our data analysis pipeline on the raw data files.
