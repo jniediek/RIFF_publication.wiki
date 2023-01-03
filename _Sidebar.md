@@ -13,5 +13,4 @@
 # How to analyze recorded data from the RIFF
 
 1. [Raw data files](File-types)
-2. [The analysis pipeline](analysis-pipeline)
-3. [Processed data files](processed-data-files)
+2. [The analysis pipeline](The-analysis-pipeline)
