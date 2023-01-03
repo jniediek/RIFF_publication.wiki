@@ -6,7 +6,7 @@ Next, download our [data processing pipeline](https://github.com/jniediek/RIFF_p
 
 In Matlab, the `processing` folder will look like this:
 
-![Matlab with pipeline](cropped_screenshot_matlab_open.png)
+![Matlab with pipeline](cropped_screenshot_matlab_open_with_mark.png)
 
 ### Experiment table
 We store information about all experiments in a table with a fixed format. The columns of this table are as follows: 
