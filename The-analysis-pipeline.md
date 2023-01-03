@@ -68,28 +68,9 @@ If the running proceeds without error, a lot of output files are are created and
 
 ![Analysis results output](cropped_screenshot_experiment_results.png)   
 
+***
 
-1. User defines experiments s/he wishes to analyze, by specifying the relevant calendar date(s), animal number(s), and experiment type(s) in a master Matlab script.
-2. A *preparation script* creates a folder structure to hold analysis results for each experiment. Here, the folder structure is *project name*/*calendar date*/*animal number*/*type of experiment*.
-3. A *worker script* receives the folder names and analysis types process. This script does not require any data structure as input, but reads everything from the folders prepared in step 2. This enables parallelized analysis of many experiments, also concurrently by independent computers.
-
-#### Preparation steps
-The preparation of result folders (step 2. above) involves: 
-
-1. Extracting TTL (transistor-transistor logic) triggers from the corresponding `.mpx` files. Four different types of triggers exist: main loop events, sounds played, camera synchronization, behavior synchronization.
-2. Parsing the log file from the Deuteron radio transceiver to extract and store both TTL events (events are registered on the transceiver for each sound played), and *clock difference* values, which are later used to convert times from the internal clock of the logger to time units common to all parts of the RIFF
-3. Parsing the neural metadata file from the logger (`.csv` converted from `.NLE`) to find onset timestamps for each `.DT2` file, and convert them to a common time units.
-
-
-#### Main steps
-
-**Saving action potentials and local field potentials**
-
-Neural data is processed for all experiment types of an animal in a day. The rationale is that since the different experiment types for an animal are carried out back-to-back, it is desirable to have a continuous stream of neural data. This allows, for instance, to compare neural responses across experiment types.
-
-
-Data from all recording channels (32 channels both for the Deuteron logger and the TBSI system) are read from files in blocks (8 `.DT2` files per block for the Deuteron logger, corresponding to approx. 65 seconds of recording; 1 `.mpx` file per block for the TBSI system). 
-
-For spike extraction, all channels are bandpass filtered between 200 Hz and 6 kHz (2nd order elliptic filter). A threshold is determined as `5/0.6745 * median(abs(filtered_data))`. For each channel separately, within each (positive or negative) threshold crossing region, a window of [-30, 80] samples around the maximum of the absolute value within the threshold crossing of the *filtered data* is extracted from the *unfiltered data*. Alternatively, a fixed extraction threshold is first calculated as the median of the thresholds of each 10th neural data file. The extracted events are stored in HDF5 files (usage of the HDF5 format allows for saving large amounts of data in one file without large RAM consumption; the `matfile` function is used here).
-
-For local field potentials, all recorded signals are downsampled to 1 kHz and saved in HDF5 files (the `matfile` function is used here).
+From here, you might want to
+- [Visualize the experiment results](Run-the-visualizer.md)
+- [Work with the analysis results just created](Loading-analysis-results.md)
+- [Read about the structure of the analysis pipeline](Pipeline-background.md)
