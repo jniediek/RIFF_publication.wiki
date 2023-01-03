@@ -13,23 +13,29 @@ We store information about all experiments in a table with a fixed format, such 
 
 ![Table with experiment data](cropped_screenshot_experiment_table.png)
 
-#### These are the columns
-- year, month, day, project name, animal number, type of experiment (e.g., "Passive Listening" or "Behavior")
-- one identifying number for the camera files, behavior files, and main `.mat` files for this experiment, respectively
-- first and last number of `.mpx` files for this experiment
-- first and last number of `.DT2` files for this experiment 
-- an indication whether the experiment finished without technical problems (true/false)
-- an indication whether the experiment should be analyzed (true/false)
-- other comments
+|Column Name|Explanation|
+|---|---|
+|Experimenter|can also be experiment name|
+|Year| |
+|Month|  |
+|Day|  |
+|Rat|  |
+|SessionType|for example, "Passive" or "Behavior"|
+|SNRFilesStart|first Alpha Omega SnR `.mpx` file for this experiment|
+|SNRFilesStop|see above|
+|CameraFileIndex|number of the `RatTracker` camera file for this experiment|
+|BehaviorFileIndex|number of the first ABET II behavior `.csv` file for this experiment|
+|MaestroTableNo|number of the `maestro` log file number|
+|NeuralFilesStart|number of the first Deuteron `.DT2` file for this experiment|
+|NeuralFilesStop|see above|
+|LoggerSN|serial number of the Deuteron logger used|
+|Sane|whether the data was recorded correctly (`0` or `1`)|
+|DoProcess|whether to process this experiment (`0` or `1`)|
+|Comment|text comment|
 
-#### Note
-In this table, *project name* is a name under which many animals and many sessions are organized, while *type of experiment* is a name for different experiments typically conducted back-to-back in the same animal on one day.
-
-Each line of this table thus allows to automatically identify all data files pertaining to exactly one experiment. 
-
+This table thus unambiguously identifies all data files that belong to a given experiment.
 
 ### How to run the data analysis pipeline
-
 
 
 
