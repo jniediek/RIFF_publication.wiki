@@ -49,7 +49,7 @@ data_location = fullfile('~', 'RIFF_data');`
 results_location = fullfile('~', 'RIFF_results');
 ```
 
-You can now run the script `main.m`. If you would like to run a different session, modify the following lines
+You can now run the script `main.m`. If you would like to run a different session, enter that session's information into an [experiment table](The-analysis-pipeline#Experiment-table), and modify the following lines in `main.m` accordingly
 ```matlab
 expdata.experimenter = categorical({'nightRIFF'});
 
