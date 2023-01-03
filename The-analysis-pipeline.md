@@ -8,7 +8,7 @@ Below is a screenshot of Matlab with the data analysis pipeline open. We marked 
 
 ![Matlab with pipeline](cropped_screenshot_matlab_open_with_mark.png)
 
-### Experiment table
+## Experiment table
 We store information about all experiments in a table with a fixed format, such as the one marked in green in the screenshot above ([link to this table](https://github.com/jniediek/RIFF_publication/blob/main/processing/session_logs/nightRIFF/2021/2021-07.csv)). This is the content of the table: 
 
 ![Table with experiment data](cropped_screenshot_experiment_table.png)
@@ -35,13 +35,39 @@ We store information about all experiments in a table with a fixed format, such 
 
 This table thus unambiguously identifies all data files that belong to a given experiment.
 
-### How to run the data analysis pipeline
+## How to run the data analysis pipeline
+This  code was tested with Matlab 2018b and Matlab 2021a.
 
+1. Navigate Matlab to the location of the pipeline code and add `analysis_pipeline` to the Matlab path
+2. Edit the script `main.m`. 
+3. In line 4, enter your location of the unzipped sample session. For example
+```matlab
+data_location = fullfile('~', 'RIFF_data');`
+```
+4. In line 5, enter the location where you would like to store the processing results. For example
+```matlab
+results_location = fullfile('~', 'RIFF_results');
+```
 
+You can now run the script `main.m`. If you would like to run a different session, modify the following lines
+```matlab
+expdata.experimenter = categorical({'nightRIFF'});
 
+expdata.year = 2021;
+expdata.month = 7;
+expdata.rat = 9;
 
+for day = 25
+    (...)
+end
+```
 
-All data processing scripts for the RIFF are written in Matlab (tested with version 2018b). The general structure of processing is as follows:
+As these are the lines that specify which session to analyze. As you can see, there is a `for`-loop in place already because we often process more than one day at once.
+
+If the running proceeds without error, a lot of output files are are created and saved in your specified results location. It looks like this in Matlab
+
+![Analysis results output](cropped_screenshot_experiment_results.png)   
+
 
 1. User defines experiments s/he wishes to analyze, by specifying the relevant calendar date(s), animal number(s), and experiment type(s) in a master Matlab script.
 2. A *preparation script* creates a folder structure to hold analysis results for each experiment. Here, the folder structure is *project name*/*calendar date*/*animal number*/*type of experiment*.
