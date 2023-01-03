@@ -4,13 +4,16 @@ So to follow these instructions, please download the file [`RIFF_data_set1.zip`]
 
 Next, download our [data processing pipeline](https://github.com/jniediek/RIFF_publication/tree/main/processing) (by cloning/downloading this repository).
 
-In Matlab, the `processing` folder will look like this:
+Below is a screenshot of Matlab with the data analysis pipeline open. We marked in green the file `2021-07.csv`, which is an experiment table, see below for details.
 
 ![Matlab with pipeline](cropped_screenshot_matlab_open_with_mark.png)
 
 ### Experiment table
-We store information about all experiments in a table with a fixed format. The columns of this table are as follows: 
+We store information about all experiments in a table with a fixed format, such as the one marked in green in the screenshot above ([link to this table](https://github.com/jniediek/RIFF_publication/blob/main/processing/session_logs/nightRIFF/2021/2021-07.csv)). This is the content of the table: 
 
+![Table with experiment data](cropped_screenshot_experiment_table.png)
+
+#### These are the columns
 - year, month, day, project name, animal number, type of experiment (e.g., "Passive Listening" or "Behavior")
 - one identifying number for the camera files, behavior files, and main `.mat` files for this experiment, respectively
 - first and last number of `.mpx` files for this experiment
@@ -22,13 +25,16 @@ We store information about all experiments in a table with a fixed format. The c
 #### Note
 In this table, *project name* is a name under which many animals and many sessions are organized, while *type of experiment* is a name for different experiments typically conducted back-to-back in the same animal on one day.
 
+Each line of this table thus allows to automatically identify all data files pertaining to exactly one experiment. 
 
 
-Each line of this table thus allows to automatically identify all data files pertaining to exactly one experiment. One such table is stored per month. The tables are saved in `.csv` format.
+### How to run the data analysis pipeline
 
 
 
-### General structure 
+
+
+
 All data processing scripts for the RIFF are written in Matlab (tested with version 2018b). The general structure of processing is as follows:
 
 1. User defines experiments s/he wishes to analyze, by specifying the relevant calendar date(s), animal number(s), and experiment type(s) in a master Matlab script.
