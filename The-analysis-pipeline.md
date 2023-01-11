@@ -36,7 +36,7 @@ We store information about all experiments in a table with a fixed format, such 
 This table thus unambiguously identifies all data files that belong to a given experiment.
 
 ## How to run the data analysis pipeline
-This  code was tested with Matlab 2018b and Matlab 2021a.
+This  code was tested with Matlab 2018b, 2020b, and 2021a.
 
 1. Navigate Matlab to the location of the pipeline code and add `analysis_pipeline` to the Matlab path
 2. Edit the script `main.m`. 
