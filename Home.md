@@ -15,4 +15,9 @@ This is a tutorial that shows how to modify the code that comes with the RIFF in
 1. [Raw data files](File-types)
 2. [The analysis pipeline](The-analysis-pipeline)
 3. [Run the visualizer](Run-the-visualizer)
-4. [Work with analysis results](Work-with-analysis-results) (from the pipeline)
+4. [Work with analysis results](Work-with-analysis-results) after running the analysis pipeline
+
+# How to work with neural data from the RIFF
+
+1. [Manually tag noise clusters](Manual-tagging)
+2. [Working with "flat" files](Create-flat-file)
