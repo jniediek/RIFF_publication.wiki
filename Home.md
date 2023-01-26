@@ -20,4 +20,4 @@ This is a tutorial that shows how to modify the code that comes with the RIFF in
 # How to work with neural data from the RIFF
 
 1. [Manually tag noise clusters](Manual-tagging)
-2. [Working with "flat" files](Create-flat-file)
+2. [Working with flat files](Creating-and-using-flat-files)
