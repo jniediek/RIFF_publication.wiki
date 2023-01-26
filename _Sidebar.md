@@ -15,4 +15,4 @@
 1. [Raw data files](File-types)
 2. [The analysis pipeline](The-analysis-pipeline)
 3. [Run the visualizer](Run-the-visualizer)
-4. [Work with results from the analysis pipeline](Work-with-analysis-results)
+4. [Work with analysis results](Work-with-analysis-results)
