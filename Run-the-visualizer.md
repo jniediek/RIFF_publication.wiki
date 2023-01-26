@@ -8,6 +8,4 @@ To visualize our sample session after running the analysis pipeline:
 
 ![Screenshot of the RIFF player](cropped_screenshot_riff_player.png)
 
-The functions of the RIFF player are explained in a screen recording video:
-
-[Video explaining the RIFF player](../raw/main/processing/RIFF_player/RIFF_player_video.mp4)
+All the functions of the RIFF player are shown in a [Video](../raw/main/processing/RIFF_player/RIFF_player_video.mp4).
