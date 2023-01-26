@@ -10,4 +10,4 @@ To visualize our sample session after running the analysis pipeline:
 
 The functions of the RIFF player are explained in a screen recording video:
 
-[Video explaining the RIFF player](../../blob/main/processing/RIFF_player/RIFF_player_video.mp4)
+[Video explaining the RIFF player](../blob/main/processing/RIFF_player/RIFF_player_video.mp4)
