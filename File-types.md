@@ -48,7 +48,7 @@ For analysis, data files are organized into folders corresponding to the file or
 
 Inside each of these folders, data are organized by the calendar date of the experiment. The `.NLE` files originating from the Deuteron logger are  converted into `.csv` format on the file server for analysis, using the "Event File Reader 7.2" DLL supplied by Deuteron.
 
-For example, our [sample recording session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) contains the following file tree:
+For example, our [sample recording session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) contains the file tree shown below. Note that this is a purely behavioral session without neural recordings, so there are not `.DT2` and `.NLE` files here. 
 
 ```
 ├── behavior
