@@ -1,0 +1,1 @@
+After running the pipeline, a number of files are available for further analysis. 
