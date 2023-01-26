@@ -16,3 +16,8 @@
 2. [The analysis pipeline](The-analysis-pipeline)
 3. [Run the visualizer](Run-the-visualizer)
 4. [Work with analysis results](Work-with-analysis-results)
+
+# How to work with neural data from the RIFF
+
+1. [Manually tag noise clusters](Manual-tagging)
+2. [Working with "flat" files](Create-flat-file)
