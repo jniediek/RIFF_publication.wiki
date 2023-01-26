@@ -71,6 +71,6 @@ If the running proceeds without error, a lot of output files are are created and
 ***
 
 From here, you might want to
-- [Visualize the experiment results](Run-the-visualizer.md)
-- [Work with the analysis results just created](Loading-analysis-results.md)
-- [Read about the structure of the analysis pipeline](Pipeline-background.md)
+- [Visualize the experiment results](Run-the-visualizer)
+- [Work with the analysis results just created](Loading-analysis-results)
+- [Read about the structure of the analysis pipeline](Pipeline-background)
