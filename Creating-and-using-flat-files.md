@@ -1,6 +1,27 @@
 ## Defintion
 
-By *flat file* we refer to a single file that incorporates a lot of information from a RIFF experiment at a 100 ms time scale.
+By *flat file* we refer to a single file that incorporates a lot of information from a RIFF experiment at a 100 ms time scale. For every 100 ms time step, a flat file contains the following information
+|Field name|Description|
+|---|---|
+|accel| Acceleration of the rat|
+|beh_foods| Rewards delivered to the rat at the 12 reward ports |
+|beh_nps| Nose-pokes of the rat at the 12 nose-poke detectors|
+|images| Images of the rat|
+|MDP_areanum_binary| Position (number) of the rat as defined by the MDP|
+|MDP_areatype_binary|  Position (type) of the rat as defined by the MDP|
+|MDP_beh_binary| Behavior of the rat as defined by the MDP|
+|MDP_type_binary| |
+|NA_FR| Neural activity, firing rate for each cluster|
+|rat_angs| 
+|rat_rs|
+|silenced| Artifacts detected in the neural signal|
+|silenced_percent| Percentage of detected artifacts|
+|sounds_speakers| Activity of the 12 loudspeakers |
+|sounds_type_binary| Sounds playing for each of the sounds |
+|speed| The speed of the rat|
+|t_sim_in_SNR_units| Time in seconds on the common time axis|
+|x| x coordiante of the rat|
+|y| y coordinate of the rat|
  
 ## Steps to create a flat file
 
