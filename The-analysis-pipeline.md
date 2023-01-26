@@ -50,27 +50,24 @@ results_location = fullfile('~', 'RIFF_results');
 ```
 
 You can now run the script `main.m`. If you would like to run a different session, enter that session's information into an [experiment table](The-analysis-pipeline#Experiment-table), and modify the following lines in `main.m` accordingly
-```matlab
-expdata.experimenter = categorical({'nightRIFF'});
 
+```matlab
+job_parts.neural = false;
+expdata.experimenter = categorical({'nightRIFF'});
+expdata.has_neural_data = false;
+expdata.do_clustering = false;
 expdata.year = 2021;
 expdata.month = 7;
+expdata.day = 25;
 expdata.rat = 9;
-
-for day = 25
-    (...)
-end
 ```
 
-As these are the lines that specify which session to analyze. As you can see, there is a `for`-loop in place already because we often process more than one day at once.
-
-If the running proceeds without error, a lot of output files are are created and saved in your specified results location. It looks like this in Matlab
+If the script finishes running without error, a lot of output files are are created and saved in your specified results location. It looks like this in Matlab
 
 ![Analysis results output](cropped_screenshot_experiment_results.png)   
 
 ***
 
-From here, you might want to
+From here, you can
 - [Visualize the experiment results](Run-the-visualizer)
 - [Work with the analysis results just created](Loading-analysis-results)
-- [Read about the structure of the analysis pipeline](Pipeline-background)
