@@ -70,4 +70,4 @@ If the script finishes running without error, a lot of output files are are crea
 
 From here, you can
 - [Visualize the experiment results](Run-the-visualizer)
-- [Work with the analysis results just created](Loading-analysis-results)
+- [Work with the analysis results just created](Work-with-analysis-results)
