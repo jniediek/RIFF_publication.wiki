@@ -2,10 +2,11 @@ We provide a custom visualizer that shows the status of the experiment at any mo
 
 To visualize our sample session after running the analysis pipeline:
 
-- Add the folder `RIFF_player` to the Matlab path.
+- Add the folder `RIFF_player` to the Matlab path
 - Run the script `RIFF_player.m`
 - Enter the output directory into the textbox and press "Load data"
+- The RIFF player nicely displays the rat image together with a lot of information about the rat behavior
+- All the functions of the RIFF player are shown in a [screen recording video](../raw/main/processing/RIFF_player/RIFF_player_video.mp4)
 
 ![Screenshot of the RIFF player](cropped_screenshot_riff_player.png)
 
-All the functions of the RIFF player are shown in a [Video](../raw/main/processing/RIFF_player/RIFF_player_video.mp4).
