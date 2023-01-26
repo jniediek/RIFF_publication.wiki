@@ -14,3 +14,4 @@
 
 1. [Raw data files](File-types)
 2. [The analysis pipeline](The-analysis-pipeline)
+3. [Run the visualizer](Run-the-visualizer)
