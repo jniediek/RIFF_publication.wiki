@@ -49,5 +49,5 @@ ax.Title.String = sprintf("Minutes %d to %d into the session", ...
 ```
 This is the generated figure
 
-<img src="../sample_trajectory.png" width=50%>
+<img src="sample_trajectory.png" width=50%>
 
