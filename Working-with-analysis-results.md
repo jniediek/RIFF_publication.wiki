@@ -70,8 +70,10 @@ hfd = histogram(beh_tab.port(fd_idx), .5:12.5, 'EdgeColor', 'none');
 
 ax.XTick = 1:12;
 ax.XLabel.String = "Port number";
-ax.YLabel.String = "# Nose-pokes";
+ax.YLabel.String = "Count";
 ax.XLim = [0 13];
+legend({'Nose-pokes', 'Rewards'}, 'Position', [.4 .8 .2 .1], ...
+    'EdgeColor', .8 * [1 1 1])
 
 for i = 1:12
     if ~hfd.Values(i)
