@@ -90,4 +90,5 @@ ax.Title.String = "Rewarded nose-pokes by port";
 ```
 
 The resulting plot looks like this:
+
 <img src="nosepokes_by_port.png" width=50%>
