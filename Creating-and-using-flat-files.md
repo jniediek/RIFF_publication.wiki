@@ -39,8 +39,8 @@ Besides the above information, which is calculated for each 100 ms time step, th
  
 ## Steps to create a flat file
 
-1. Process a session with neural recordings from the RIFF as explained [here](../The-analysis-pipeline)
-2. Manually tag noise clusters as explained [here](../Manual-tagging)
+1. Process a session with neural recordings from the RIFF as explained [here](The-analysis-pipeline)
+2. Manually tag noise clusters as explained [here](Manual-tagging)
 3. Additionally to `analysis_pipeline`, also add the folder `RIFF_player` to the Matlab path
 4. Run the code
    ```matlab
