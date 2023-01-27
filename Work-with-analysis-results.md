@@ -12,7 +12,7 @@ The following Matlab script produces a simple plot of the rat trajectory in a tw
 - `t_frames` are the time stamps for each image taken at 30 frames per second
 - `loc_arr` are the x, y coordinates of the rat at each time stamp
 
-Here is the script
+The script is also available [here](../sample_script_1.m").
 
 ```matlab
 S = load("RIFF_s1_R1_1_camera_analyzed_data.mat");
@@ -49,4 +49,5 @@ ax.Title.String = sprintf("Minutes %d to %d into the session", ...
 ```
 This is the generated figure
 
+<img src="../sample_trajectory.png" width=50%>
 
