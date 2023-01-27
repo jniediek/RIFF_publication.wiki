@@ -17,8 +17,8 @@ For every 100 ms time step, a flat file contains the following information
 |MDP_beh_binary| Behavior of the rat as defined by the MDP (see `mdata.beh_names`)|
 |MDP_type_binary| State of the MDP (see `mdata.type_names`)|
 |NA_FR| Neural activity, firing rate for each cluster|
-|rat_angs| 
-|rat_rs|
+|rat_angs| Angular coordiante of the rat|
+|rat_rs| Radial coordinate of the rat (distance from center)|
 |silenced| Artifacts detected in the neural signal|
 |silenced_percent| Percentage of detected artifacts|
 |sounds_speakers| Activity of the 12 loudspeakers |
