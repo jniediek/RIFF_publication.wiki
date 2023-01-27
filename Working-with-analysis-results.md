@@ -51,3 +51,41 @@ This is the generated figure
 
 <img src="sample_trajectory.png" width=50%>
 
+### Example 2: Plotting nose-pokes and rewards by port
+
+The Matlab script below plots a histogram of nose-pokes and food rewards. It uses the file `behavior_table.mat`. The script is also available [here](sample_script_2.m).
+
+```matlab
+S = load('behavior_table.mat');
+beh_tab = S.behavior_table;
+
+pk_idx = beh_tab.event_type == "nosepoke";
+fd_idx = beh_tab.event_type == "food";
+figure()
+ax = axes();
+ax.NextPlot = "add";
+
+hpk = histogram(beh_tab.port(pk_idx), .5:12.5, 'EdgeColor', 'none');
+hfd = histogram(beh_tab.port(fd_idx), .5:12.5, 'EdgeColor', 'none');
+
+ax.XTick = 1:12;
+ax.XLabel.String = "Port number";
+ax.YLabel.String = "# Nose-pokes";
+ax.XLim = [0 13];
+
+for i = 1:12
+    if ~hfd.Values(i)
+        continue
+    end
+    pct = hfd.Values(i)/hpk.Values(i);
+    text(i + .25, hfd.Values(i), sprintf('%.1f%%', pct * 100), ...
+        'HorizontalAlignment', 'left', ...
+        'VerticalAlignment', 'bottom', ...
+        'Rotation', 90);
+end
+
+ax.Title.String = "Rewarded nose-pokes by port";
+```
+
+The resulting plot looks like this:
+<img src="nosepokes_by_port.png" width=50%>
