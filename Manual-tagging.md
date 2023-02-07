@@ -1,3 +1,5 @@
+To follow the steps outlined here, first download and process the [sample session with neural recordings](https://drive.google.com/drive/folders/1tahOTfqlI2sV1GFwaklZldCf_2n7rGmu). You can download the entire folder `RIFF_data` and process it in the same manner as before.
+
 After processing a session with neural recordings in the analysis pipeline, it is generally a good idea to manually identify noise clusters. To do so:
 
 1. Add the folder `analysis_pipeline` to the Matlab path
