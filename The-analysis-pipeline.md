@@ -1,4 +1,4 @@
-Here we show how to use the data analysis pipeline to process raw data files from the RIFF. We use our [sample session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) to illustrate the processing steps.
+Here we show how to use the data analysis pipeline to process raw data files from the RIFF. We use our [10 minute behavioral sample session](https://figshare.com/articles/dataset/Sample_session_of_a_freely_moving_rat_in_the_RIFF_an_automated_environment_for_studying_the_neural_basis_of_auditory-guided_complex_behavior/15082971) to illustrate the processing steps.
 
 To follow these instructions, please download the file [`RIFF_data_set1.zip`](https://figshare.com/ndownloader/files/29001174) and unzip it. This will create a folder `RIFF_data`.
 
