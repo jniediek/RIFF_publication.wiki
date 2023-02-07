@@ -40,11 +40,11 @@ This  code was tested with Matlab 2018b, 2020b, and 2021a.
 
 1. Navigate Matlab to the location of the pipeline code and add `analysis_pipeline` to the Matlab path
 2. Edit the script `main.m`. 
-3. In line 4, enter your location of the unzipped sample session. For example
+3. In line 23, enter your location of the unzipped sample session. For example
 ```matlab
 data_location = fullfile('~', 'RIFF_data');`
 ```
-4. In line 5, enter the location where you would like to store the processing results. For example
+4. In line 26, enter the location where you would like to store the processing results. For example
 ```matlab
 results_location = fullfile('~', 'RIFF_results');
 ```
@@ -60,6 +60,18 @@ expdata.year = 2021;
 expdata.month = 7;
 expdata.day = 25;
 expdata.rat = 9;
+```
+For example, for our [sample session with neural data](https://drive.google.com/drive/folders/1tahOTfqlI2sV1GFwaklZldCf_2n7rGmu), use the following settings:
+
+```matlab
+job_parts.neural = true;
+expdata.experimenter = categorical({'nightRIFF'});
+expdata.has_neural_data = true;
+expdata.do_clustering = true;
+expdata.year = 2020;
+expdata.month = 6;
+expdata.day = 29;
+expdata.rat = 5;
 ```
 
 If the script finishes running without error, a lot of output files are are created and saved in your specified results location. It looks like this in Matlab
